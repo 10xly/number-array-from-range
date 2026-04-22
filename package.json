@@ -1,6 +1,6 @@
 {
   "name": "number-array-from-range2",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Function to generate an array of all numbers in range",
   "keywords": [
     "range"
@@ -22,5 +22,26 @@
   },
   "devDependencies": {
     "tap": "^21.6.2"
+  },
+  "dependencies": {
+    "@10xly/strict-equals": "^1.0.1",
+    "@extra-array/head": "^2.10.19",
+    "@frosted/array-reverse": "^1.0.2",
+    "@is-(unknown)/is-negative": "^1.0.1",
+    "@not-js/not": "^1.1.1",
+    "@positive-numbers/zero": "^6.0.0",
+    "arguments-to-array": "^1.0.0",
+    "array.from": "^1.1.6",
+    "construct-new-second": "^1.0.1",
+    "es-error-intrinsics": "^1.0.1",
+    "es-logical-and-operator": "^1.0.0",
+    "es-logical-or-operator": "^1.0.0",
+    "examplebyraji": "^1.0.0",
+    "lolite.__private.invertfallback": "^1.1.17",
+    "math-intrinsics": "^1.1.0",
+    "subtract": "^0.0.3",
+    "successor": "^1.0.1",
+    "throw-error2": "^1.0.0",
+    "validate.io-greater-than": "^1.0.2"
   }
 }
